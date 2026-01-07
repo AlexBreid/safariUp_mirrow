@@ -1,0 +1,24 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://t.me/SafariUpbot",
+      "permanent": false
+    },
+    {
+      "source": "/h100",
+      "destination": "https://t.me/SafariUpbot?start=ref_BIGBONUSH100",
+      "permanent": false
+    },
+    {
+      "source": "/e100",
+      "destination": "https://t.me/SafariUpbot?start=ref_BIGBONUSE100",
+      "permanent": false
+    },
+    {
+      "source": "/t100",
+      "destination": "https://t.me/SafariUpbot?start=ref_BIGBONUST100",
+      "permanent": false
+    }
+  ]
+}
